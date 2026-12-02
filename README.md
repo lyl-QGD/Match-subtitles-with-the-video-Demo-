@@ -6,8 +6,7 @@ M1—M7 的本地 MVP 代码已实现，包括 Supabase 查询、R2 私有素材
 
 - Python 3.13（本机已检测到 3.13.15）。
 - Node.js 24 LTS：本项目验证使用 `.tools` 下官方便携版，不修改系统安装；可自行安装 [官方 Node.js](https://nodejs.org/) 后使用系统 npm。
-- FFmpeg 当前未检测到，M1 不需要；M4 前从 [官方入口](https://ffmpeg.org/download.html) 选择 Windows 构建，并将其 bin 加入 PATH，验证 `ffmpeg -version` 和 `ffprobe -version`。
-- 不需要 Docker、本地数据库或云服务器。M2 注册 Supabase，M3 注册 R2，详见 [实现手册](docs/实现手册.md)。
+
 
 ## 安装与配置（PowerShell，在项目根目录）
 
